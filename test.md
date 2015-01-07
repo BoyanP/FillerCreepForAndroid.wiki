@@ -1,0 +1,1 @@
+You are playing as the white pixels. you want more pixels than the black pixels
